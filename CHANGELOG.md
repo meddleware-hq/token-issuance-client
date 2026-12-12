@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.21] - 2026-12-12
+
+### Added
+- The portable deployment result (FU-0186): `deploymentToJson` writes what a person published (package, coin type, capabilities, publish digest, fee) as a versioned JSON document (`meddleware.token-deployment/1`) and `parseDeploymentJson` reads it back, refusing a file it cannot fully check (`DeploymentFormatError`). The format is published as `schemas/token-deployment.schema.json`; round-trip, refusal and schema-agreement tests prove it.
+
 ## [0.0.20] - 2026-12-10
 
 ### Fixed

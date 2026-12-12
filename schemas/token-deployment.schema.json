@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://meddleware.dev/schemas/token-deployment-1.schema.json",
+  "title": "Token deployment result, version 1",
+  "description": "What a person published with Token Issuance (@meddleware/token-issuance-client): the package, the coin type, the capabilities and the publish transaction. Public chain data; nothing secret. The coin's source package is a separate download.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "exportedAt", "network", "packageId", "coinType", "digest", "feeRecipient", "feeMist"],
+  "properties": {
+    "schema": { "const": "meddleware.token-deployment/1" },
+    "exportedAt": { "type": "string", "format": "date-time", "pattern": "Z$", "description": "RFC 3339, UTC." },
+    "network": { "enum": ["testnet", "mainnet", "localnet"] },
+    "packageId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$" },
+    "coinType": { "type": "string", "pattern": "^0x[0-9a-f]{64}::[a-z][a-z0-9_]{0,63}::[A-Z][A-Za-z0-9_]{0,63}$", "description": "Defined in packageId." },
+    "treasuryCapId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$", "description": "Absent for a fixed supply." },
+    "metadataCapId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$", "description": "Absent for frozen metadata." },
+    "initialCoinId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$", "description": "Absent for a zero supply." },
+    "currencyId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$", "description": "The pending Currency object, until it is finalized." },
+    "upgradeCapId": { "type": "string", "pattern": "^0x[0-9a-f]{64}$", "description": "Present only for an upgradeable package." },
+    "currencyVersion": { "type": "string", "pattern": "^(0|[1-9][0-9]{0,19})$" },
+    "currencyDigest": { "type": "string", "pattern": "^[1-9A-HJ-NP-Za-km-z]{43,44}$" },
+    "digest": { "type": "string", "pattern": "^[1-9A-HJ-NP-Za-km-z]{43,44}$", "description": "The publish transaction." },
+    "feeRecipient": { "type": "string", "pattern": "^0x[0-9a-f]{64}$" },
+    "feeMist": { "type": "string", "pattern": "^(0|[1-9][0-9]{0,19})$", "description": "The platform fee in MIST, as text (a u64 does not fit a JSON number)." }
+  }
+}

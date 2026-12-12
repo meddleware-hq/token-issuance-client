@@ -68,3 +68,7 @@ export {
 } from './results.js'
 // Listing the coins a wallet deployed or still controls (read-only).
 export { DEFAULT_MAX_TOKEN_PAGES, listMyTokens } from './tokens.js'
+
+// The portable deployment result (FU-0186): a versioned JSON document of what a person published, with a reader that refuses anything it cannot fully check.
+export { DEPLOYMENT_SCHEMA, DeploymentFormatError, deploymentToJson, parseDeploymentJson } from './export.js'
+export type { DeploymentDocument } from './export.js'
