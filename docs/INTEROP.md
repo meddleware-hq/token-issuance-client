@@ -8,10 +8,11 @@ This page lists what the project speaks today, what is planned, what was conside
 
 - The pinned Move template, with a check that the artefact matches it
 - The result is a standard Sui coin (the coin registry)
+- The deployment result as versioned JSON with a published JSON Schema (2020-12), round-trip tested
 
 ## Planned
 
-- A machine-readable deployment result (JSON)
+- none
 
 ## Considered, not applicable
 
