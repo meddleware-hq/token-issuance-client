@@ -1,6 +1,6 @@
 # @meddleware/token-issuance-client
 
-Deploy Sui coins from [`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui)
+Deploy Sui coins from [`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui)
 without the Sui CLI: the Move rules, the compiled template and its patcher, the publish and finalize
 transactions, publish-result parsing, owned-token discovery, and the downloadable source package.
 

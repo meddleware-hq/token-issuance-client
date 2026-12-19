@@ -2,7 +2,7 @@
 
 ## What this package is
 
-The client for [`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-org/token-issuance-template-sui):
+The client for [`@meddleware/token-issuance-template-sui`](https://github.com/meddleware-hq/token-issuance-template-sui):
 everything an app needs to deploy a Sui coin from the template without the Sui CLI — the Move and
 metadata rules, the compiled template module and its patcher, the publish and finalize transactions,
 publish-result parsing, owned-token discovery and the downloadable source package. Apps (the token

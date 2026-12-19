@@ -145,7 +145,7 @@ called by the script; the workflow (or the operator) starts `sui start --with-fa
 **Location:** `token-issuance-client/docs/audit/token-issuance-client-audit.md`. This is a new directory in the
 repo.
 
-> **Access note:** `meddleware-org/token-issuance-client` is not in this session's attached repository
+> **Access note:** `meddleware-hq/token-issuance-client` is not in this session's attached repository
 > list. It is public, so it was cloned read-only. Nothing was pushed.
 
 ---
