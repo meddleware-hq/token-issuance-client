@@ -1,0 +1,22 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@meddleware/token-issuance-client",
+  "version": "0.0.22",
+  "license": "0BSD",
+  "exports": {
+    ".": "./src/index.ts",
+    "./template": "./src/template/index.ts",
+    "./deploy": "./src/deploy.ts",
+    "./package": "./src/package.ts"
+  },
+  "publish": {
+    "include": [
+      "src",
+      "schemas",
+      "README.md",
+      "LICENSE",
+      "CHANGELOG.md",
+      "jsr.json"
+    ]
+  }
+}
