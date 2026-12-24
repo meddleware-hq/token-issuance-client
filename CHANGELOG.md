@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- CI: the Sui CLI is pinned to 1.86.1 (testnet-v1.86.1, binary checksum `2eff15ea…`), the release both networks run since 2026-12-16 (protocol 147); 1.85.2 refused to serialise an upgrade there (workspace FU-0331).
 - CI: the green-CI read is pinned to the web-foundation commit that refuses a tag on a commit that is not on main, even when the CI fallback would pass (workspace FU-0361).
 - CI: a release reads the green CI result instead of running CI again.
 
